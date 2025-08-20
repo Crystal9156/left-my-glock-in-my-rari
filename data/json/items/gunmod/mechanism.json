@@ -85,11 +85,10 @@
     "color": "red",
     "location": "mechanism",
     "mod_targets": [ "glock_17", "glock_19", "glock_20", "glock_21", "glock_22", "glock_31" ],
-    "install_time": "10 m",
-    "min_skills": [ [ "weapon", 5 ] ],
+    "install_time": "5 m",
+    "min_skills": [ [ "weapon", 2 ] ],
     "dispersion_modifier": 100,
-    "mode_modifier": [ [ "semi-auto", "auto", 6 ] ],
-    "flags": [ "INSTALL_DIFFICULT" ]
+    "mode_modifier": [ [ "semi-auto", "auto", 6 ] ]
   },
   {
     "id": "waterproof_gunmod",
